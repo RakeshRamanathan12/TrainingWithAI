@@ -1,0 +1,16 @@
+Your Test Strategy document has been exported as a .docx with approval and document control sections included.
+👉 Download the Test Strategy (.docx)
+What’s included (audit-ready)
+•	Controlled document header (classification & review frequency)
+•	Purpose & scope aligned to bi-weekly releases
+•	Risk-based testing section
+•	Defect management & SLA reference
+•	Entry & exit quality gates
+•	Document Control table (versioning, author, description)
+•	Formal Approval section (sign-off ready)
+If you want, I can:
+•	Expand it to a full enterprise-grade strategy (10–15 pages)
+•	Add Risk Scoring Matrix & SLA tables
+•	Map controls to ISO 9001 / SOC 2
+•	Apply company branding (logo, header/footer)
+Just tell me what to add next.

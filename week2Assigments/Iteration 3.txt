@@ -1,0 +1,193 @@
+Below is an **enhanced, audit-ready Test Strategy** for a **customer-facing web application with bi-weekly releases**, with **explicit Risk-Based Testing**, **Defect SLAs**, and **formal compliance language**.
+This version is suitable for **enterprise audits (ISO / SOC / internal QA audits)** and **senior Test Lead interviews**.
+
+---
+
+# **Test Strategy – Customer-Facing Web Application (Bi-Weekly Releases)**
+
+**Document Classification:** Controlled
+**Review Frequency:** Quarterly or upon major release model change
+
+---
+
+## **1. Purpose & Scope (Audit-Ready)**
+
+This Test Strategy establishes a **standardized, risk-based quality assurance framework** for validating a customer-facing web application delivered on a **bi-weekly release cadence**.
+The strategy ensures:
+
+* Consistent verification of functional and non-functional requirements
+* Measurable quality gates for release decisions
+* Controlled defect management aligned with business impact
+* Compliance with internal quality standards and audit expectations
+
+---
+
+## **2. Risk-Based Testing (RBT) Strategy**
+
+### **2.1 Risk Identification**
+
+Risks are identified during:
+
+* Requirement and design reviews
+* Change impact analysis per sprint
+* Historical defect trend analysis
+* Production incident retrospectives
+
+### **2.2 Risk Classification Criteria**
+
+Each feature is assessed based on:
+
+* **Customer Impact**
+* **Business Criticality**
+* **Change Frequency**
+* **Complexity**
+* **Defect History**
+
+---
+
+### **2.3 Risk Categories & Testing Focus**
+
+| Risk Level   | Description                                 | Testing Approach                                  |
+| ------------ | ------------------------------------------- | ------------------------------------------------- |
+| **Critical** | Revenue, security, or customer trust impact | Full regression + automation + manual exploratory |
+| **High**     | Core customer journeys                      | Automated regression + targeted manual            |
+| **Medium**   | UI or non-core logic changes                | Partial regression                                |
+| **Low**      | Cosmetic or isolated changes                | Smoke + sanity only                               |
+
+---
+
+### **2.4 Risk Coverage Enforcement**
+
+* **Critical & High risks must have automation coverage**
+* No release proceeds without validation of **all Critical risk areas**
+* Risk coverage is reviewed during **release readiness sign-off**
+
+---
+
+## **3. Test Approach (Controlled & Repeatable)**
+
+* Shift-left testing through early involvement in sprint planning
+* Continuous testing integrated with CI/CD pipelines
+* Mandatory smoke testing for every deployment
+* Regression scope driven by **risk scoring**, not test volume
+
+---
+
+## **4. Defect Management & SLAs**
+
+### **4.1 Defect Classification**
+
+| Severity     | Definition                                        |
+| ------------ | ------------------------------------------------- |
+| **Critical** | System unusable, security breach, payment failure |
+| **High**     | Major feature failure, no workaround              |
+| **Medium**   | Partial functionality issue with workaround       |
+| **Low**      | Minor UI or cosmetic issue                        |
+
+---
+
+### **4.2 Defect SLA Matrix (Audit-Traceable)**
+
+| Severity     | Acknowledgement   | Resolution        | Verification      |
+| ------------ | ----------------- | ----------------- | ----------------- |
+| **Critical** | ≤ 2 hours         | ≤ 24 hours        | Same day          |
+| **High**     | ≤ 4 hours         | ≤ 48 hours        | Next business day |
+| **Medium**   | ≤ 1 business day  | ≤ 5 business days | Within sprint     |
+| **Low**      | ≤ 2 business days | As per priority   | Best effort       |
+
+> **SLA breaches are documented and reviewed during retrospectives.**
+
+---
+
+### **4.3 Defect Lifecycle Control**
+
+New → Open → In Progress → Fixed → Retest → Closed
+All status transitions are **tool-tracked and audit-traceable**.
+
+---
+
+## **5. Entry & Exit Criteria (Quality Gates)**
+
+### **5.1 Entry Criteria**
+
+* Approved requirements with acceptance criteria
+* Risk assessment completed
+* Environment validated
+* Unit test pass rate ≥ 90%
+
+---
+
+### **5.2 Exit Criteria**
+
+* Zero open **Critical / High** defects
+* ≥ 95% pass rate for risk-based regression
+* All SLA deviations documented
+* Test Summary Report approved
+
+---
+
+## **6. Audit & Compliance Controls**
+
+### **6.1 Documentation Control**
+
+* Test Strategy, Test Plans, and Reports are **version-controlled**
+* All changes follow **change approval process**
+* Evidence retained for **minimum audit retention period**
+
+---
+
+### **6.2 Traceability**
+
+* Requirements ↔ Test Cases ↔ Defects mapping maintained
+* Traceability Matrix available for audit inspection
+
+---
+
+### **6.3 Release Approval Governance**
+
+* Formal test sign-off required from Test Lead
+* Business approval documented prior to production deployment
+* Post-release smoke results archived
+
+---
+
+## **7. Metrics & Monitoring (Audit-Friendly)**
+
+* Risk coverage percentage
+* Defect leakage per release
+* SLA compliance rate
+* Automation coverage trend
+* Release quality index
+
+---
+
+## **8. Continuous Improvement**
+
+* Quarterly quality audits
+* Root Cause Analysis (RCA) for escaped defects
+* Risk model refinement based on production data
+* Automation stabilization reviews
+
+---
+
+## **9. Approval & Ownership**
+
+This Test Strategy is reviewed, approved, and maintained by the **Quality Assurance Leadership Team**.
+Any deviation from this strategy must be **formally approved and documented**.
+
+---
+
+### 🧠 **Interview-Winning Statement**
+
+> *“Our release decisions are driven by risk coverage and SLA compliance, not just test execution numbers.”*
+
+---
+
+If you want next:
+
+* A **1-page audit checklist**
+* **Risk scoring formula with examples**
+* **Release sign-off template**
+* Mapping to **ISO 9001 / SOC-2 controls**
+
+Just say the word 👌
